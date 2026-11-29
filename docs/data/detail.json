@@ -1,6 +1,6 @@
 {
-  "last_date": "2026-11-22",
-  "prev_date": "2026-11-15",
+  "last_date": "2026-11-29",
+  "prev_date": "2026-11-22",
   "stores": [
     "central",
     "gama",
@@ -16,11 +16,11 @@
       "display_label": "1 kg",
       "price_usd": 1.01,
       "by_store": {
-        "central": 0.99,
+        "central": 0.89,
         "gama": 1.06,
         "plansuarez": 1.01
       },
-      "weekly_change_pct": 2.02
+      "weekly_change_pct": 0.0
     },
     {
       "id": "arroz",
@@ -31,7 +31,7 @@
       "display_label": "1 kg",
       "price_usd": 1.46,
       "by_store": {
-        "central": 0.77,
+        "central": 1.39,
         "gama": 1.82,
         "plansuarez": 1.46
       },
@@ -58,13 +58,13 @@
       "ref_unit": "kg",
       "household_qty": 3.0,
       "display_label": "1 kg",
-      "price_usd": 2.8,
+      "price_usd": 2.65,
       "by_store": {
-        "central": 2.88,
+        "central": 2.65,
         "gama": 2.8,
         "plansuarez": 2.6
       },
-      "weekly_change_pct": 0.0
+      "weekly_change_pct": -5.36
     },
     {
       "id": "lentejas",
@@ -73,13 +73,13 @@
       "ref_unit": "kg",
       "household_qty": 1.5,
       "display_label": "1 kg",
-      "price_usd": 3.8,
+      "price_usd": 3.55,
       "by_store": {
-        "central": 3.88,
-        "gama": 3.8,
+        "central": 3.23,
+        "gama": 3.65,
         "plansuarez": 3.55
       },
-      "weekly_change_pct": 0.0
+      "weekly_change_pct": -6.58
     },
     {
       "id": "aceite",
@@ -94,7 +94,7 @@
         "gama": 3.86,
         "plansuarez": 3.99
       },
-      "weekly_change_pct": 11.88
+      "weekly_change_pct": 0.0
     },
     {
       "id": "margarina",
@@ -118,13 +118,13 @@
       "ref_unit": "kg",
       "household_qty": 4.0,
       "display_label": "1 kg",
-      "price_usd": 1.55,
+      "price_usd": 1.65,
       "by_store": {
-        "central": 1.5,
+        "central": 1.65,
         "gama": 1.55,
-        "plansuarez": 1.66
+        "plansuarez": 19.02
       },
-      "weekly_change_pct": -0.64
+      "weekly_change_pct": 6.45
     },
     {
       "id": "sal",
@@ -133,13 +133,13 @@
       "ref_unit": "kg",
       "household_qty": 1.0,
       "display_label": "1 kg",
-      "price_usd": 0.81,
+      "price_usd": 0.87,
       "by_store": {
         "central": 1.07,
-        "gama": 0.81,
+        "gama": 0.87,
         "plansuarez": 0.68
       },
-      "weekly_change_pct": -6.9
+      "weekly_change_pct": 7.41
     },
     {
       "id": "cafe",
@@ -148,13 +148,13 @@
       "ref_unit": "kg",
       "household_qty": 1.0,
       "display_label": "1 kg",
-      "price_usd": 13.95,
+      "price_usd": 14.0,
       "by_store": {
         "central": 15.25,
         "gama": 13.95,
-        "plansuarez": 13.9
+        "plansuarez": 14.0
       },
-      "weekly_change_pct": 0.0
+      "weekly_change_pct": 0.36
     },
     {
       "id": "carne_molida",
@@ -163,13 +163,13 @@
       "ref_unit": "kg",
       "household_qty": 4.0,
       "display_label": "1 kg",
-      "price_usd": 9.5,
+      "price_usd": 8.99,
       "by_store": {
         "central": 10.9,
         "gama": 5.99,
-        "plansuarez": 9.5
+        "plansuarez": 8.99
       },
-      "weekly_change_pct": 8.57
+      "weekly_change_pct": -5.37
     },
     {
       "id": "pollo",
@@ -178,13 +178,13 @@
       "ref_unit": "kg",
       "household_qty": 6.0,
       "display_label": "1 kg",
-      "price_usd": 10.4,
+      "price_usd": 9.49,
       "by_store": {
-        "central": 10.4,
-        "gama": 8.49,
-        "plansuarez": 10.83
+        "central": 10.98,
+        "gama": 9.49,
+        "plansuarez": 6.47
       },
-      "weekly_change_pct": 38.79
+      "weekly_change_pct": -8.75
     },
     {
       "id": "huevos",
@@ -193,13 +193,13 @@
       "ref_unit": "u",
       "household_qty": 60.0,
       "display_label": "cartón 30",
-      "price_usd": 5.88,
+      "price_usd": 5.58,
       "by_store": {
-        "central": 5.75,
-        "gama": 5.99,
-        "plansuarez": 5.88
+        "central": 5.58,
+        "gama": 5.75,
+        "plansuarez": 5.3
       },
-      "weekly_change_pct": 2.24
+      "weekly_change_pct": -5.1
     },
     {
       "id": "sardinas",
@@ -213,7 +213,7 @@
         "gama": 1.59,
         "plansuarez": 5.36
       },
-      "weekly_change_pct": 18.43
+      "weekly_change_pct": 0.16
     },
     {
       "id": "atun",
@@ -228,7 +228,7 @@
         "gama": 1.99,
         "plansuarez": 3.14
       },
-      "weekly_change_pct": 1.75
+      "weekly_change_pct": -0.0
     },
     {
       "id": "leche_polvo",
@@ -241,7 +241,7 @@
       "by_store": {
         "central": 17.23,
         "gama": 15.62,
-        "plansuarez": 15.62
+        "plansuarez": 15.4
       },
       "weekly_change_pct": -0.03
     },
@@ -267,13 +267,13 @@
       "ref_unit": "kg",
       "household_qty": 0.5,
       "display_label": "200 g",
-      "price_usd": 9.16,
+      "price_usd": 7.79,
       "by_store": {
         "central": 9.46,
-        "gama": 9.16,
-        "plansuarez": 7.95
+        "gama": 7.79,
+        "plansuarez": 7.15
       },
-      "weekly_change_pct": 13.79
+      "weekly_change_pct": -14.96
     },
     {
       "id": "tomate",
@@ -286,9 +286,9 @@
       "by_store": {
         "central": 5.49,
         "gama": 5.88,
-        "plansuarez": 3.34
+        "plansuarez": 3.58
       },
-      "weekly_change_pct": 19.15
+      "weekly_change_pct": 0.0
     },
     {
       "id": "cebolla",
@@ -300,10 +300,10 @@
       "price_usd": 2.29,
       "by_store": {
         "central": 2.29,
-        "gama": 2.16,
+        "gama": 1.99,
         "plansuarez": 6.4
       },
-      "weekly_change_pct": 4.77
+      "weekly_change_pct": 0.0
     },
     {
       "id": "papa",
@@ -312,13 +312,13 @@
       "ref_unit": "kg",
       "household_qty": 6.0,
       "display_label": "1 kg",
-      "price_usd": 2.49,
+      "price_usd": 2.25,
       "by_store": {
-        "central": 2.79,
-        "gama": 2.49,
+        "central": 2.69,
+        "gama": 2.25,
         "plansuarez": 1.86
       },
-      "weekly_change_pct": 6.41
+      "weekly_change_pct": -9.64
     },
     {
       "id": "platano",
@@ -327,12 +327,12 @@
       "ref_unit": "kg",
       "household_qty": 6.0,
       "display_label": "1 kg",
-      "price_usd": 2.31,
+      "price_usd": 2.29,
       "by_store": {
-        "gama": 2.29,
+        "gama": 2.25,
         "plansuarez": 2.33
       },
-      "weekly_change_pct": -0.07
+      "weekly_change_pct": -0.94
     }
   ]
 }
