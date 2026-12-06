@@ -1,13 +1,13 @@
 {
   "base_date": "2026-06-12",
-  "last_date": "2026-11-29",
-  "weeks": 26,
+  "last_date": "2026-12-06",
+  "weeks": 27,
   "household_size": 5,
-  "index_usd": 86.46,
-  "index_bs": 137.45,
-  "basket_cost_usd": 390.5,
-  "basket_cost_bs_oficial": 361743.27,
-  "basket_cost_bs_paralelo": 423593.66,
+  "index_usd": 87.66,
+  "index_bs": 140.74,
+  "basket_cost_usd": 397.59,
+  "basket_cost_bs_oficial": 371938.25,
+  "basket_cost_bs_paralelo": 429662.43,
   "coverage": "22/22",
   "stores": [
     "central",
@@ -15,29 +15,29 @@
     "plansuarez"
   ],
   "metrics": {
-    "weekly_pct": -2.48,
-    "monthly_pct": -3.05,
-    "accumulated_pct": -13.54,
-    "annualized_pct": -26.8,
+    "weekly_pct": 1.39,
+    "monthly_pct": -1.32,
+    "accumulated_pct": -12.34,
+    "annualized_pct": -23.8,
     "interannual_pct": null,
-    "accumulated_bs_pct": 37.45
+    "accumulated_bs_pct": 40.74
   },
   "rates": {
-    "oficial": 926.3592,
-    "paralelo": 1084.7469,
-    "brecha_pct": 17.1,
-    "date": "2026-11-29"
+    "oficial": 935.4819,
+    "paralelo": 1080.6671,
+    "brecha_pct": 15.52,
+    "date": "2026-12-06"
   },
   "dispersion": {
     "by_store": {
-      "central": 378.21,
-      "gama": 321.96,
-      "plansuarez": 398.43
+      "central": 378.7,
+      "gama": 338.58,
+      "plansuarez": 322.95
     },
     "common_products": 19,
-    "min": 321.96,
-    "median": 378.21,
-    "max": 398.43,
-    "cv_pct": 8.8
+    "min": 322.95,
+    "median": 338.58,
+    "max": 378.7,
+    "cv_pct": 6.8
   }
 }
