@@ -1,13 +1,13 @@
 {
   "base_date": "2026-06-14",
-  "last_date": "2026-12-06",
-  "weeks": 23,
+  "last_date": "2026-12-14",
+  "weeks": 24,
   "household_size": 5,
-  "index_usd": 94.09,
-  "index_bs": 151.06,
-  "basket_cost_usd": 415.34,
-  "basket_cost_bs_oficial": 388543.05,
-  "basket_cost_bs_paralelo": 448844.27,
+  "index_usd": 95.84,
+  "index_bs": 154.5,
+  "basket_cost_usd": 416.32,
+  "basket_cost_bs_oficial": 391059.08,
+  "basket_cost_bs_paralelo": 452984.76,
   "coverage": "21/22",
   "stores": [
     "angelicas",
@@ -15,29 +15,29 @@
     "trio"
   ],
   "metrics": {
-    "weekly_pct": -2.8,
-    "monthly_pct": -0.03,
-    "accumulated_pct": -5.91,
-    "annualized_pct": -11.9,
+    "weekly_pct": 1.86,
+    "monthly_pct": 0.18,
+    "accumulated_pct": -4.16,
+    "annualized_pct": -8.1,
     "interannual_pct": null,
-    "accumulated_bs_pct": 51.06
+    "accumulated_bs_pct": 54.5
   },
   "rates": {
-    "oficial": 935.4819,
-    "paralelo": 1080.6671,
-    "brecha_pct": 15.52,
-    "date": "2026-12-06"
+    "oficial": 939.3233,
+    "paralelo": 1088.0687,
+    "brecha_pct": 15.84,
+    "date": "2026-12-14"
   },
   "dispersion": {
     "by_store": {
-      "angelicas": 176.08,
-      "superfresh": 601.32,
-      "trio": 167.81
+      "angelicas": 291.34,
+      "superfresh": 668.59,
+      "trio": 268.81
     },
-    "common_products": 10,
-    "min": 167.81,
-    "median": 176.08,
-    "max": 601.32,
-    "cv_pct": 64.3
+    "common_products": 13,
+    "min": 268.81,
+    "median": 291.34,
+    "max": 668.59,
+    "cv_pct": 44.8
   }
 }
