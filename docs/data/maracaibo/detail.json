@@ -1,6 +1,6 @@
 {
-  "last_date": "2026-12-14",
-  "prev_date": "2026-12-06",
+  "last_date": "2026-12-20",
+  "prev_date": "2026-12-14",
   "stores": [
     "angelicas",
     "superfresh",
@@ -14,12 +14,13 @@
       "ref_unit": "kg",
       "household_qty": 12.0,
       "display_label": "1 kg",
-      "price_usd": 1.8,
+      "price_usd": 1.1,
       "by_store": {
         "angelicas": 2.28,
-        "superfresh": 1.32
+        "superfresh": 1.1,
+        "trio": 1.0
       },
-      "weekly_change_pct": 8.29
+      "weekly_change_pct": -38.93
     },
     {
       "id": "arroz",
@@ -32,7 +33,7 @@
       "by_store": {
         "angelicas": 1.71,
         "superfresh": 1.47,
-        "trio": 1.25
+        "trio": 1.11
       },
       "weekly_change_pct": 0.0
     },
@@ -75,7 +76,7 @@
         "superfresh": 3.55,
         "trio": 5.0
       },
-      "weekly_change_pct": 41.49
+      "weekly_change_pct": 0.12
     },
     {
       "id": "aceite",
@@ -120,7 +121,7 @@
         "superfresh": 1.69,
         "trio": 1.0
       },
-      "weekly_change_pct": 25.65
+      "weekly_change_pct": 0.0
     },
     {
       "id": "sal",
@@ -129,13 +130,12 @@
       "ref_unit": "kg",
       "household_qty": 1.0,
       "display_label": "1 kg",
-      "price_usd": 1.16,
+      "price_usd": 7.01,
       "by_store": {
         "angelicas": 1.16,
-        "superfresh": 12.87,
-        "trio": 1.0
+        "superfresh": 12.87
       },
-      "weekly_change_pct": 0.0
+      "weekly_change_pct": 504.31
     },
     {
       "id": "cafe",
@@ -144,13 +144,13 @@
       "ref_unit": "kg",
       "household_qty": 1.0,
       "display_label": "1 kg",
-      "price_usd": 14.2,
+      "price_usd": 11.8,
       "by_store": {
-        "angelicas": 16.04,
-        "superfresh": 14.2,
+        "angelicas": 17.12,
+        "superfresh": 11.8,
         "trio": 10.0
       },
-      "weekly_change_pct": 0.0
+      "weekly_change_pct": -16.9
     },
     {
       "id": "carne_molida",
@@ -163,7 +163,7 @@
       "by_store": {
         "angelicas": 11.39,
         "superfresh": 10.99,
-        "trio": 14.29
+        "trio": 11.43
       },
       "weekly_change_pct": 0.0
     },
@@ -174,13 +174,13 @@
       "ref_unit": "kg",
       "household_qty": 6.0,
       "display_label": "1 kg",
-      "price_usd": 12.86,
+      "price_usd": 12.5,
       "by_store": {
         "angelicas": 14.99,
         "superfresh": 9.31,
-        "trio": 12.86
+        "trio": 12.5
       },
-      "weekly_change_pct": 5.84
+      "weekly_change_pct": -2.78
     },
     {
       "id": "huevos",
@@ -203,13 +203,13 @@
       "ref_unit": "kg",
       "household_qty": 1.0,
       "display_label": "170 g",
-      "price_usd": 1.0,
+      "price_usd": 1.09,
       "by_store": {
         "angelicas": 0.85,
         "superfresh": 1.09,
-        "trio": 1.0
+        "trio": 2.72
       },
-      "weekly_change_pct": -4.11
+      "weekly_change_pct": 9.0
     },
     {
       "id": "atun",
@@ -224,7 +224,7 @@
         "superfresh": 1.67,
         "trio": 2.47
       },
-      "weekly_change_pct": 19.27
+      "weekly_change_pct": -0.02
     },
     {
       "id": "leche_polvo",
@@ -239,7 +239,7 @@
         "superfresh": 17.05,
         "trio": 17.5
       },
-      "weekly_change_pct": 6.07
+      "weekly_change_pct": 0.0
     },
     {
       "id": "queso_blanco",
@@ -248,12 +248,11 @@
       "ref_unit": "kg",
       "household_qty": 3.0,
       "display_label": "1 kg",
-      "price_usd": 15.05,
+      "price_usd": 18.99,
       "by_store": {
-        "superfresh": 18.99,
-        "trio": 11.11
+        "superfresh": 18.99
       },
-      "weekly_change_pct": -20.75
+      "weekly_change_pct": 26.17
     },
     {
       "id": "mantequilla",
@@ -275,12 +274,11 @@
       "ref_unit": "kg",
       "household_qty": 4.0,
       "display_label": "1 kg",
-      "price_usd": 2.5,
+      "price_usd": 2.99,
       "by_store": {
-        "angelicas": 2.99,
-        "trio": 2.0
+        "angelicas": 2.99
       },
-      "weekly_change_pct": -16.39
+      "weekly_change_pct": 19.84
     },
     {
       "id": "cebolla",
@@ -324,7 +322,7 @@
         "angelicas": 2.25,
         "superfresh": 2.28
       },
-      "weekly_change_pct": 0.44
+      "weekly_change_pct": -0.22
     }
   ]
 }

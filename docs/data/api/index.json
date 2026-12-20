@@ -196,6 +196,13 @@
       "index_bs": 140.86,
       "weekly_change_pct": -0.32,
       "basket_cost_usd": 397.41
+    },
+    {
+      "date": "2026-12-20",
+      "index_usd": 86.66,
+      "index_bs": 139.92,
+      "weekly_change_pct": -0.82,
+      "basket_cost_usd": 381.22
     }
   ]
 }
